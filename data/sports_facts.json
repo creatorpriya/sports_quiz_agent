@@ -1,0 +1,82 @@
+[
+  {
+    "sport": "Cricket",
+    "fact": "The first official Test cricket match was played between Australia and England in 1877 at the Melbourne Cricket Ground."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "India won the ICC Men's Cricket World Cup in 1983, 2011 and the ICC T20 World Cup in 2007 and 2024."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "Sachin Tendulkar scored 100 international centuries, the highest by any cricketer."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "Virat Kohli holds multiple ODI batting records including fastest to 13000 ODI runs."
+  },
+  {
+    "sport": "Football",
+    "fact": "The FIFA World Cup was first held in Uruguay in 1930."
+  },
+  {
+    "sport": "Football",
+    "fact": "Lionel Messi captained Argentina to win the FIFA World Cup in 2022."
+  },
+  {
+    "sport": "Football",
+    "fact": "Cristiano Ronaldo is one of the highest international goal scorers in football history."
+  },
+  {
+    "sport": "Football",
+    "fact": "Real Madrid has won the UEFA Champions League more times than any other club."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "The NBA was founded in 1946."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "Michael Jordan won six NBA championships with the Chicago Bulls."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "LeBron James became the NBA's all-time leading scorer in 2023."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "Stephen Curry revolutionized basketball with three-point shooting."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "India won its first Thomas Cup title in 2022."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "P. V. Sindhu won India's first Olympic badminton silver medal in 2016."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "Prakash Padukone became the first Indian to win the All England Championship."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "The Thomas Cup is the world men's team badminton championship."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Wimbledon is the oldest Grand Slam tournament."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Novak Djokovic has won the most Grand Slam men's singles titles."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Rafael Nadal is known as the King of Clay."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Serena Williams won 23 Grand Slam singles titles."
+  }
+]
